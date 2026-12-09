@@ -1,9 +1,9 @@
 {
   "name": "Fear & Greed France",
   "version": "3.0",
-  "generated_at": "2026-12-08T05:48:17.489Z",
-  "market_date": "2026-12-07",
-  "score": 63.5,
+  "generated_at": "2026-12-09T02:54:32.600Z",
+  "market_date": "2026-12-08",
+  "score": 62,
   "label": "Avidité",
   "coverage_pct": 90,
   "minimum_coverage_pct": 70,
@@ -12,64 +12,64 @@
     "momentum": {
       "name": "Momentum CAC 40",
       "weight": 15,
-      "score": 56.9,
+      "score": 51.9,
       "metrics": {
-        "ratio": 1.0122835402667831,
-        "r20": 0.013779432062938968,
-        "r60": 0.02820601456354277
+        "ratio": 1.0080161299126165,
+        "r20": 0.0038497036076210467,
+        "r60": 0.02721539694896946
       }
     },
     "breadth": {
       "name": "Breadth CAC 40",
       "weight": 20,
-      "score": 69.2,
+      "score": 68.3,
       "metrics": {
         "usable": 40,
         "above50": 31,
-        "above200": 22,
-        "pos20": 30
+        "above200": 23,
+        "pos20": 28
       }
     },
     "strength": {
       "name": "Force du marché",
       "weight": 10,
-      "score": 56.2,
+      "score": 56.7,
       "metrics": {
         "usable": 40,
-        "avgPosition": 56.187143819308176
+        "avgPosition": 56.693850796692956
       }
     },
     "volatility": {
       "name": "Volatilité",
       "weight": 15,
-      "score": 34.9,
+      "score": 35,
       "metrics": {
-        "vol": 0.1534477941862616,
-        "percentile": 65.11904761904762
+        "vol": 0.15334051833782023,
+        "percentile": 65.03968253968254
       }
     },
     "drawdown": {
       "name": "Drawdown",
       "weight": 10,
-      "score": 48.4,
+      "score": 44.1,
       "metrics": {
-        "drawdown": -0.04346538592606641
+        "drawdown": -0.04762421163779573
       }
     },
     "relative": {
       "name": "France vs Europe",
       "weight": 10,
-      "score": 99.7,
+      "score": 99.5,
       "metrics": {
-        "relative60": 0.04016716896479777
+        "relative60": 0.03763582671392496
       }
     },
     "risk": {
       "name": "Actions vs or",
       "weight": 10,
-      "score": 91.6,
+      "score": 91,
       "metrics": {
-        "relative60": 0.10784570978179597,
+        "relative60": 0.10445904711612997,
         "alignedDays": 1280
       }
     },
