@@ -3630,5 +3630,21 @@
       "risk": 93.9,
       "news": null
     }
+  },
+  {
+    "date": "2026-12-11",
+    "score": 49.9,
+    "label": "Neutre",
+    "coverage_pct": 90,
+    "components": {
+      "momentum": 31.7,
+      "breadth": 45.8,
+      "strength": 50.1,
+      "volatility": 25.9,
+      "drawdown": 27.3,
+      "relative": 100,
+      "risk": 94.1,
+      "news": null
+    }
   }
 ]
