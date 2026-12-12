@@ -3633,17 +3633,17 @@
   },
   {
     "date": "2026-12-11",
-    "score": 49.9,
+    "score": 54.6,
     "label": "Neutre",
     "coverage_pct": 90,
     "components": {
-      "momentum": 31.7,
-      "breadth": 45.8,
-      "strength": 50.1,
-      "volatility": 25.9,
-      "drawdown": 27.3,
+      "momentum": 41,
+      "breadth": 50,
+      "strength": 54.2,
+      "volatility": 29.7,
+      "drawdown": 36.1,
       "relative": 100,
-      "risk": 94.1,
+      "risk": 94.8,
       "news": null
     }
   }
