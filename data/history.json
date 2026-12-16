@@ -3665,17 +3665,17 @@
   },
   {
     "date": "2026-12-15",
-    "score": 55.3,
-    "label": "Avidité",
+    "score": 52.8,
+    "label": "Neutre",
     "coverage_pct": 90,
     "components": {
-      "momentum": 39.8,
-      "breadth": 53.3,
-      "strength": 54.2,
-      "volatility": 36.8,
-      "drawdown": 31.3,
-      "relative": 100,
-      "risk": 90.4,
+      "momentum": 34.9,
+      "breadth": 51.7,
+      "strength": 52.6,
+      "volatility": 33.1,
+      "drawdown": 27.6,
+      "relative": 99.9,
+      "risk": 89.6,
       "news": null
     }
   }
