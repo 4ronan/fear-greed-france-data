@@ -3648,6 +3648,22 @@
     }
   },
   {
+    "date": "2026-12-14",
+    "score": 55.1,
+    "label": "Avidité",
+    "coverage_pct": 90,
+    "components": {
+      "momentum": 38.5,
+      "breadth": 55,
+      "strength": 54.4,
+      "volatility": 29.8,
+      "drawdown": 34.7,
+      "relative": 100,
+      "risk": 94.4,
+      "news": null
+    }
+  },
+  {
     "date": "2026-12-15",
     "score": 55.3,
     "label": "Avidité",
