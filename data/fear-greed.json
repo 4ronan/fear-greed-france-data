@@ -1,9 +1,9 @@
 {
   "name": "Fear & Greed France",
   "version": "3.0",
-  "generated_at": "2026-12-16T23:32:48.546Z",
-  "market_date": "2026-12-15",
-  "score": 52.8,
+  "generated_at": "2026-12-17T21:29:23.066Z",
+  "market_date": "2026-12-17",
+  "score": 51.3,
   "label": "Neutre",
   "coverage_pct": 90,
   "minimum_coverage_pct": 70,
@@ -12,65 +12,65 @@
     "momentum": {
       "name": "Momentum CAC 40",
       "weight": 15,
-      "score": 34.9,
+      "score": 37.7,
       "metrics": {
-        "ratio": 0.986218949722047,
-        "r20": -0.011289124306526399,
-        "r60": -0.003787918705036364
+        "ratio": 0.9808965196618518,
+        "r20": -0.0007783988694182176,
+        "r60": -0.0008637060912396466
       }
     },
     "breadth": {
       "name": "Breadth CAC 40",
       "weight": 20,
-      "score": 51.7,
+      "score": 49.2,
       "metrics": {
         "usable": 40,
-        "above50": 24,
-        "above200": 21,
-        "pos20": 17
+        "above50": 21,
+        "above200": 17,
+        "pos20": 21
       }
     },
     "strength": {
       "name": "Force du marché",
       "weight": 10,
-      "score": 52.6,
+      "score": 50.1,
       "metrics": {
         "usable": 40,
-        "avgPosition": 52.57353931294783
+        "avgPosition": 50.14057025863874
       }
     },
     "volatility": {
       "name": "Volatilité",
       "weight": 15,
-      "score": 33.1,
+      "score": 30.4,
       "metrics": {
-        "vol": 0.15610898420095662,
-        "percentile": 66.94444444444444
+        "vol": 0.1609174406746574,
+        "percentile": 69.56349206349206
       }
     },
     "drawdown": {
       "name": "Drawdown",
       "weight": 10,
-      "score": 27.6,
+      "score": 23.5,
       "metrics": {
-        "drawdown": -0.06899016334366859
+        "drawdown": -0.07467084776320843
       }
     },
     "relative": {
       "name": "France vs Europe",
       "weight": 10,
-      "score": 99.9,
+      "score": 98.9,
       "metrics": {
-        "relative60": 0.04867647981250056
+        "relative60": 0.03566231046130319
       }
     },
     "risk": {
       "name": "Actions vs or",
       "weight": 10,
-      "score": 89.6,
+      "score": 88.6,
       "metrics": {
-        "relative60": 0.09452336564724817,
-        "alignedDays": 1280
+        "relative60": 0.08899398012125515,
+        "alignedDays": 1281
       }
     },
     "news": {
