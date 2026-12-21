@@ -1,9 +1,9 @@
 {
   "name": "Fear & Greed France",
   "version": "3.0",
-  "generated_at": "2026-12-18T21:18:58.538Z",
+  "generated_at": "2026-12-21T23:47:48.292Z",
   "market_date": "2026-12-18",
-  "score": 58.9,
+  "score": 59,
   "label": "Avidité",
   "coverage_pct": 90,
   "minimum_coverage_pct": 70,
@@ -36,7 +36,7 @@
       "score": 53,
       "metrics": {
         "usable": 40,
-        "avgPosition": 53.010471807465095
+        "avgPosition": 53.01047187548503
       }
     },
     "volatility": {
@@ -51,7 +51,7 @@
     "drawdown": {
       "name": "Drawdown",
       "weight": 10,
-      "score": 29.7,
+      "score": 29.6,
       "metrics": {
         "drawdown": -0.06551893552147037
       }
@@ -67,10 +67,10 @@
     "risk": {
       "name": "Actions vs or",
       "weight": 10,
-      "score": 92.2,
+      "score": 92.7,
       "metrics": {
-        "relative60": 0.11473960053177379,
-        "alignedDays": 1281
+        "relative60": 0.11887793013296144,
+        "alignedDays": 1280
       }
     },
     "news": {
