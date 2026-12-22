@@ -3710,5 +3710,21 @@
       "risk": 92.7,
       "news": null
     }
+  },
+  {
+    "date": "2026-12-22",
+    "score": 64.7,
+    "label": "Avidité",
+    "coverage_pct": 90,
+    "components": {
+      "momentum": 59.2,
+      "breadth": 69.2,
+      "strength": 56,
+      "volatility": 44.4,
+      "drawdown": 39,
+      "relative": 100,
+      "risk": 93.2,
+      "news": null
+    }
   }
 ]
