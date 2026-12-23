@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-22T22:24:10.643Z",
-  "market_date": "2026-12-22",
+  "generated_at": "2026-12-23T22:08:36.287Z",
+  "market_date": "2026-12-23",
   "assets": {
     "cac": {
       "symbol": "^FCHI",
       "currency": "EUR",
-      "close": 8267.08984375,
+      "close": 8355.6796875,
       "previous_close": 8221.5595703125,
-      "change_1d": 0.0055379120041783025
+      "change_1d": 0.016313220872570033
     },
     "euro": {
       "symbol": "^STOXX50E",
       "currency": "",
-      "close": 6173.02978515625,
+      "close": 6241.5,
       "previous_close": 6160.259765625,
-      "change_1d": 0.0020729677021913417
+      "change_1d": 0.013187793610316634
     },
     "gold": {
       "symbol": "GC=F",
       "currency": "USD",
-      "close": 3615.800048828125,
-      "previous_close": 3635.89990234375,
-      "change_1d": -0.005528164706258387
+      "close": 3639.199951171875,
+      "previous_close": 3607.300048828125,
+      "change_1d": 0.008843151917488301
     },
     "fx": {
       "symbol": "EURUSD=X",
       "currency": "USD",
-      "close": 1.0702054500579834,
-      "previous_close": 1.068056583404541,
-      "change_1d": 0.002011940834251158
+      "close": 1.0679197311401367,
+      "previous_close": 1.0706638097763062,
+      "change_1d": -0.00256296945045964
     }
   }
 }
