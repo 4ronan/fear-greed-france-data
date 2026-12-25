@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:11:20.843Z",
+  "generated_at": "2026-12-25T22:10:25.193Z",
   "market_date": "2026-12-24",
   "assets": {
     "cac": {
@@ -26,9 +26,9 @@
     "fx": {
       "symbol": "EURUSD=X",
       "currency": "USD",
-      "close": 1.0699764490127563,
-      "previous_close": 1.070297122001648,
-      "change_1d": -0.0002996111848753147
+      "close": 1.0704345703125,
+      "previous_close": 1.067463755607605,
+      "change_1d": 0.0027830590868203053
     }
   }
 }
