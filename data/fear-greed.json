@@ -1,7 +1,7 @@
 {
   "name": "Fear & Greed France",
   "version": "3.0",
-  "generated_at": "2026-12-25T22:10:25.193Z",
+  "generated_at": "2026-12-29T01:15:35.579Z",
   "market_date": "2026-12-24",
   "score": 71.5,
   "label": "Avidité",
@@ -12,7 +12,7 @@
     "momentum": {
       "name": "Momentum CAC 40",
       "weight": 15,
-      "score": 71.5,
+      "score": 71.4,
       "metrics": {
         "ratio": 1.018864194219258,
         "r20": 0.03372409930931486,
@@ -36,7 +36,7 @@
       "score": 59.8,
       "metrics": {
         "usable": 40,
-        "avgPosition": 59.76489717074976
+        "avgPosition": 59.754301871226026
       }
     },
     "volatility": {
@@ -45,7 +45,7 @@
       "score": 53.5,
       "metrics": {
         "vol": 0.13258795027988335,
-        "percentile": 46.46825396825397
+        "percentile": 46.50516282764099
       }
     },
     "drawdown": {
@@ -70,7 +70,7 @@
       "score": 98.1,
       "metrics": {
         "relative60": 0.16975494485688736,
-        "alignedDays": 1280
+        "alignedDays": 1278
       }
     },
     "news": {

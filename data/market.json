@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:10:25.193Z",
+  "generated_at": "2026-12-29T01:15:35.579Z",
   "market_date": "2026-12-24",
   "assets": {
     "cac": {
@@ -12,23 +12,23 @@
     "euro": {
       "symbol": "^STOXX50E",
       "currency": "",
-      "close": 6257.18994140625,
+      "close": 6290.64013671875,
       "previous_close": 6241.5,
-      "change_1d": 0.0025138094057919336
+      "change_1d": 0.007873129330890016
     },
     "gold": {
       "symbol": "GC=F",
       "currency": "USD",
-      "close": 3646.699951171875,
-      "previous_close": 3618.60009765625,
-      "change_1d": 0.007765393455282599
+      "close": 3623.800048828125,
+      "previous_close": 3646.699951171875,
+      "change_1d": -0.00627962339933974
     },
     "fx": {
       "symbol": "EURUSD=X",
       "currency": "USD",
-      "close": 1.0704345703125,
-      "previous_close": 1.067463755607605,
-      "change_1d": 0.0027830590868203053
+      "close": 1.0676915645599365,
+      "previous_close": 1.0698391199111938,
+      "change_1d": -0.002007362893437281
     }
   }
 }
