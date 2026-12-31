@@ -1,9 +1,9 @@
 {
   "name": "Fear & Greed France",
   "version": "3.0",
-  "generated_at": "2026-12-30T22:56:23.571Z",
-  "market_date": "2026-12-30",
-  "score": 72,
+  "generated_at": "2026-12-31T22:50:25.909Z",
+  "market_date": "2026-12-31",
+  "score": 71.2,
   "label": "Avidité",
   "coverage_pct": 90,
   "minimum_coverage_pct": 70,
@@ -12,48 +12,48 @@
     "momentum": {
       "name": "Momentum CAC 40",
       "weight": 15,
-      "score": 69.2,
+      "score": 62.8,
       "metrics": {
-        "ratio": 1.0218572328705804,
-        "r20": 0.022794644984530432,
-        "r60": 0.06865036846127204
+        "ratio": 1.0184396502381228,
+        "r20": 0.002252646936087066,
+        "r60": 0.07834901669513483
       }
     },
     "breadth": {
       "name": "Breadth CAC 40",
       "weight": 20,
-      "score": 72.5,
+      "score": 65.8,
       "metrics": {
         "usable": 40,
-        "above50": 32,
+        "above50": 30,
         "above200": 26,
-        "pos20": 29
+        "pos20": 23
       }
     },
     "strength": {
       "name": "Force du marché",
       "weight": 10,
-      "score": 59.9,
+      "score": 59,
       "metrics": {
         "usable": 40,
-        "avgPosition": 59.91894337377384
+        "avgPosition": 59.00165060915411
       }
     },
     "volatility": {
       "name": "Volatilité",
       "weight": 15,
-      "score": 56.5,
+      "score": 70.3,
       "metrics": {
-        "vol": 0.12922283853722993,
-        "percentile": 43.53174603174603
+        "vol": 0.11536885798924401,
+        "percentile": 29.72222222222222
       }
     },
     "drawdown": {
       "name": "Drawdown",
       "weight": 10,
-      "score": 55.7,
+      "score": 52.4,
       "metrics": {
-        "drawdown": -0.03678883727801219
+        "drawdown": -0.03989332384305
       }
     },
     "relative": {
@@ -67,9 +67,9 @@
     "risk": {
       "name": "Actions vs or",
       "weight": 10,
-      "score": 98.8,
+      "score": 97.9,
       "metrics": {
-        "relative60": 0.1919756838769633,
+        "relative60": 0.17064971712609878,
         "alignedDays": 1280
       }
     },
