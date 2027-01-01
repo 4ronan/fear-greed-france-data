@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:50:25.909Z",
+  "generated_at": "2027-01-01T22:53:00.602Z",
   "market_date": "2026-12-31",
   "assets": {
     "cac": {
@@ -19,16 +19,16 @@
     "gold": {
       "symbol": "GC=F",
       "currency": "USD",
-      "close": 3588.89990234375,
+      "close": 3596.699951171875,
       "previous_close": 3533.60009765625,
-      "change_1d": 0.01564970657663811
+      "change_1d": 0.01785710090892212
     },
     "fx": {
       "symbol": "EURUSD=X",
       "currency": "USD",
-      "close": 1.0539628267288208,
-      "previous_close": 1.062925100326538,
-      "change_1d": -0.008431707553960277
+      "close": 1.0544073581695557,
+      "previous_close": 1.059714913368225,
+      "change_1d": -0.005008474573411248
     }
   }
 }
